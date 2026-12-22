@@ -4,7 +4,7 @@
  * 3) Deploy sebagai Web App: Execute as Me; Who has access: Anyone.
  */
 const SPREADSHEET_ID = 'GANTI_DENGAN_ID_SPREADSHEET';
-const GOOGLE_CLIENT_ID = 'GANTI_DENGAN_GOOGLE_OAUTH_CLIENT_ID';
+const GOOGLE_CLIENT_ID = '915695315099-l7bnk5uh1i7jamb90c6n2k82qa9d2c0b.apps.googleusercontent.com';
 const ADMIN_EMAILS = ['email-admin-anda@gmail.com'];
 const CASH_RATE_PER_KG = 2500;
 const SHELLS_KG_PER_PRODUCT = 4;
