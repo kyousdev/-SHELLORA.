@@ -14,14 +14,78 @@
     <header class="topbar"><a class="brand" href="#home" data-page="home"><span class="shell-mark">◉</span> Shellora</a><button id="loginTop" class="login-top">Masuk</button><div id="userMenu" class="user-menu hidden"><span id="userLabel"></span><button id="adminLink" class="text-btn hidden" type="button">Admin</button><button id="logoutBtn" class="text-btn">Keluar</button></div></header>
     <main id="main" class="main">
       <section class="page active" id="page-home">
-        <div class="hero"><p class="eyebrow">DARI LAUT UNTUK BUMI</p><h1>Cangkang kerang bekas, jadi pupuk yang menyuburkan tanah.</h1><p class="lead">Beli pupuk Shellora, atau tukarkan kerangmu dengan pupuk maupun uang.</p><div class="hero-actions"><button class="primary" data-page="buy">Beli pupuk</button><button class="outline" data-page="exchange">Tukar kerang</button></div><div class="hero-art" aria-label="Ilustrasi kerang dan tunas"><div class="sun-disc"></div><div class="sprout"><i></i><b></b></div><div class="shell-illustration"><span></span><span></span><span></span><span></span><span></span></div></div></div>
+        <div class="hero"><p class="eyebrow">DARI LAUT UNTUK BUMI</p><h1>Cangkang kerang bekas, jadi pupuk yang menyuburkan tanah.</h1><p class="lead">Beli pupuk Shellora, atau tukarkan cangkang kerangmu dengan uang.</p><div class="hero-actions"><button class="primary" data-page="buy">Beli pupuk</button><button class="outline" data-page="exchange">Tukar kerang</button></div><div class="hero-art" aria-label="Ilustrasi kerang dan tunas"><div class="sun-disc"></div><div class="sprout"><i></i><b></b></div><div class="shell-illustration"><span></span><span></span><span></span><span></span><span></span></div></div></div>
         <section class="content-section"><h2>Cara kerjanya</h2><div class="steps"><article class="step"><h3>1. Pilih kebutuhanmu</h3><p>Beli pupuk jadi, atau tukarkan kerang yang kamu punya.</p></article><article class="step"><h3>2. Bayar atau kirim kerang</h3><p>Pilih metode pembayaran, atau minta kerangmu dijemput.</p></article><article class="step"><h3>3. Terima hasilnya</h3><p>Pupuk sampai di rumah, atau uang masuk ke rekening/e-wallet kamu.</p></article></div></section>
-        <section class="rate-card"><h2>Nilai tukar kerang</h2><div class="rate-row"><span>Kerang jadi uang</span><strong id="cashRate">Rp 2.500 per kg kerang</strong></div><div class="rate-row"><span>Kerang jadi pupuk</span><strong id="fertRate">4 kg kerang = 1 pupuk Shellora</strong></div></section>
+        <section class="rate-card"><h2>Nilai tukar cangkang kerang</h2><div class="rate-row"><span>Kerang menjadi uang</span><strong id="cashRate">Rp6.000 per kg kerang</strong></div></section>
         <section class="content-section product-teaser"><h2>Kenali pupuk SHELLORA</h2><p>Pupuk berbahan dasar cangkang kerang untuk membantu memenuhi kebutuhan kalsium tanaman.</p><button class="outline" data-page="product">Lihat informasi produk</button></section>
       </section>
       <section class="page" id="page-product"><div class="page-heading"><p class="eyebrow">INFORMASI PRODUK</p><h1>Pupuk SHELLORA</h1><p class="lead">Dari cangkang kerang, untuk tanaman dan bumi.</p></div><article class="info-card"><h2>Cara pemakaian</h2><p>Campurkan 5 ml pupuk SHELLORA dengan 1 liter air dan siap untuk digunakan.</p></article><h2 class="section-title">Manfaat</h2><div class="benefits"><article class="info-card"><h3>Memperkuat Batang dan Dinding Sel</h3><p>Membantu tanaman tumbuh lebih kokoh dan tegak sehingga tidak mudah rebah saat diterpa angin atau hujan.</p></article><article class="info-card"><h3>Mencegah Bunga dan Buah Rontok</h3><p>Membantu memperkuat tangkai bunga dan buah muda agar potensi hasil panen lebih optimal.</p></article><article class="info-card"><h3>Membantu mencegah Blossom End Rot</h3><p>Mendukung pemenuhan kalsium pada tanaman cabai, tomat, terong, dan paprika. Hasil dapat dipengaruhi kondisi tanaman dan lingkungan.</p></article><article class="info-card"><h3>Meningkatkan Kualitas dan Daya Simpan Buah</h3><p>Membantu menjaga kekuatan kulit buah, mengurangi risiko retak, dan mendukung daya simpan setelah panen.</p></article><article class="info-card"><h3>Merangsang Pertumbuhan Akar Baru</h3><p>Mendukung perkembangan ujung akar sehingga penyerapan air dan unsur hara dapat berlangsung lebih optimal.</p></article></div><p class="note">Gunakan sesuai petunjuk pada label. Respons tanaman dapat berbeda bergantung jenis tanaman, media, dan kondisi budidaya.</p></section>
-      <section class="page" id="page-buy"><div class="page-heading"><p class="eyebrow">TOKO SHELLORA</p><h1>Beli pupuk</h1><p class="lead">Isi pesananmu, lalu kirim untuk dicatat oleh admin.</p></div><form id="buyForm" class="form-card"><label>Nama penerima<input name="recipient" required maxlength="80" placeholder="Nama lengkap"></label><label>Nomor WhatsApp<input name="phone" required inputmode="tel" placeholder="08xxxxxxxxxx"></label><label>Alamat pengiriman<textarea name="address" required rows="3" placeholder="Alamat lengkap"></textarea></label><label>Jumlah produk<select name="quantity"><option value="1">1 botol</option><option value="2">2 botol</option><option value="3">3 botol</option><option value="5">5 botol</option></select></label><label>Metode pembayaran<select name="payment"><option value="Transfer bank">Transfer bank</option><option value="E-wallet">E-wallet</option><option value="COD">COD (konfirmasi admin)</option></select></label><button class="primary full" type="submit">Kirim pesanan</button></form></section>
-      <section class="page" id="page-exchange"><div class="page-heading"><p class="eyebrow">PROGRAM DAUR ULANG</p><h1>Tukar kerang</h1><p class="lead">Tukarkan kerang yang sudah dibersihkan menjadi pupuk atau uang.</p></div><form id="exchangeForm" class="form-card"><label>Nama lengkap<input name="name" required maxlength="80"></label><label>Nomor WhatsApp<input name="phone" required inputmode="tel" placeholder="08xxxxxxxxxx"></label><label>Berat kerang (kg)<input name="weight" type="number" min="1" step="0.5" required></label><label>Ingin ditukar menjadi<select name="destination"><option value="Uang">Uang</option><option value="Pupuk SHELLORA">Pupuk SHELLORA</option></select></label><label>Alamat penjemputan / keterangan<textarea name="address" rows="3" required></textarea></label><button class="primary full" type="submit">Ajukan penukaran</button></form></section>
+      <section class="page" id="page-buy">
+  <div class="page-heading">
+    <p class="eyebrow">TOKO SHELLORA</p>
+    <h1>Beli Pupuk SHELLORA</h1>
+    <p class="lead">Pupuk cair dari cangkang kerang untuk tanamanmu.</p>
+  </div>
+
+  <div class="product-card">
+    <div class="product-image">
+      <img src="assets/Fotoprodukshellora%20.jpg.jpeg" alt="Pupuk Cair SHELLORA 100 ml">
+    </div>
+
+    <div class="product-detail">
+      <p class="eyebrow">PRODUK SHELLORA</p>
+      <h2>Pupuk Cair SHELLORA</h2>
+      <p>Isi bersih 100 ml</p>
+      <strong class="product-price">Rp15.000</strong>
+    </div>
+  </div>
+
+  <form id="buyForm" class="form-card">
+    <h2>Detail Pesanan</h2>
+
+    <label>
+      Nama penerima
+      <input name="recipient" required maxlength="80" placeholder="Nama lengkap">
+    </label>
+
+    <label>
+      Nomor WhatsApp
+      <input name="phone" required inputmode="tel" placeholder="08xxxxxxxxxx">
+    </label>
+
+    <label>
+      Alamat pengiriman
+      <textarea name="address" required rows="3" placeholder="Alamat lengkap"></textarea>
+    </label>
+
+    <label>Jumlah produk</label>
+
+    <div class="quantity-control">
+      <button type="button" id="qtyMinus">−</button>
+      <strong id="qtyDisplay">1</strong>
+      <button type="button" id="qtyPlus">+</button>
+    </div>
+
+    <input type="hidden" name="quantity" id="buyQuantity" value="1">
+
+    <div class="total-row">
+      <span>Total pembayaran</span>
+      <strong id="buyTotal">Rp15.000</strong>
+    </div>
+
+    <label>
+      Metode pembayaran
+      <select name="payment" required>
+        <option value="Transfer bank">Transfer bank</option>
+        <option value="E-wallet">E-wallet</option>
+        <option value="COD">COD (konfirmasi admin)</option>
+      </select>
+    </label>
+
+    <button class="primary full" type="submit">Kirim pesanan</button>
+  </form>
+</section>
+      <section class="page" id="page-exchange"><div class="page-heading"><p class="eyebrow">PROGRAM DAUR ULANG</p><h1>Tukar kerang</h1><p class="lead">Tukarkan kerang yang sudah dibersihkan menjadi uang sebesar Rp6.000 per kg.</p></div><form id="exchangeForm" class="form-card"><label>Nama lengkap<input name="name" required maxlength="80"></label><label>Nomor WhatsApp<input name="phone" required inputmode="tel" placeholder="08xxxxxxxxxx"></label><label>Berat kerang (kg)<input name="weight" type="number" min="1" step="0.5" required></label><label>Alamat penjemputan / keterangan<textarea name="address" rows="3" required></textarea></label><button class="primary full" type="submit">Ajukan penukaran</button></form></section>
       <section class="page" id="page-history"><div class="page-heading"><p class="eyebrow">AKUNMU</p><h1>Riwayat transaksi</h1></div><div id="historyList" class="empty-state">Masuk untuk melihat riwayat transaksi.</div></section>
       <section class="page" id="page-admin"><div class="page-heading"><p class="eyebrow">AREA ADMIN</p><h1>Dashboard admin</h1><p class="lead">Pantau dan perbarui status pembelian maupun penukaran.</p></div><div class="admin-tabs"><button class="tab active" data-admin-tab="all">Semua</button><button class="tab" data-admin-tab="purchase">Pembelian</button><button class="tab" data-admin-tab="exchange">Penukaran</button></div><div id="adminList" class="transaction-list">Memuat data...</div></section>
     </main>
