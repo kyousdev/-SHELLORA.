@@ -18,3 +18,47 @@ $$('[data-admin-tab]').forEach(b=>b.addEventListener('click',()=>{adminFilter=b.
 $('#helpBtn').addEventListener('click',()=>$('#chatPanel').classList.toggle('hidden'));$('#closeChat').addEventListener('click',()=>$('#chatPanel').classList.add('hidden'));$('#chatForm').addEventListener('submit',async e=>{e.preventDefault();const input=e.currentTarget.message;const msg=input.value.trim();if(!msg)return;addBubble(msg,'user');input.value='';try{const r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:msg})});const d=await r.json();addBubble(d.reply||d.error||'Maaf, belum bisa menjawab.','bot')}catch(_){addBubble('Chatbot belum terhubung. Silakan coba lagi nanti.','bot')}});function addBubble(t,who){const b=document.createElement('div');b.className='bubble '+who;b.textContent=t;$('#chatMessages').appendChild(b);$('#chatMessages').scrollTop=$('#chatMessages').scrollHeight}
 window.handleGoogleCredential=async credential=>{try{const d=await api('googleLogin',{idToken:credential.credential});session=d.token;localStorage.setItem('shellora_token',session);setUser(d.user);$('#authModal').classList.add('hidden');toast('Berhasil masuk dengan Google.')}catch(e){toast(e.message)}};
 window.addEventListener('load',()=>{loadMe();const clientId=CFG.GOOGLE_CLIENT_ID;if(clientId&&!clientId.includes('PASTE_')&&window.google?.accounts?.id){google.accounts.id.initialize({client_id:clientId,callback:window.handleGoogleCredential});google.accounts.id.renderButton($('#googleButton'),{theme:'outline',size:'large',shape:'pill',text:'continue_with',width:280})}});
+// ==================================
+// FITUR JUMLAH PRODUK SHELLORA
+// ==================================
+(() => {
+  const hargaProduk = 15000;
+  let jumlahProduk = 1;
+
+  const tombolKurang = document.getElementById('qtyMinus');
+  const tombolTambah = document.getElementById('qtyPlus');
+  const tampilanJumlah = document.getElementById('qtyDisplay');
+  const inputJumlah = document.getElementById('buyQuantity');
+  const tampilanTotal = document.getElementById('buyTotal');
+
+  if (!tombolKurang || !tombolTambah ||
+      !tampilanJumlah || !inputJumlah || !tampilanTotal) {
+    return;
+  }
+
+  function perbaruiPesanan() {
+    tampilanJumlah.textContent = jumlahProduk;
+    inputJumlah.value = jumlahProduk;
+
+    const total = hargaProduk * jumlahProduk;
+
+    tampilanTotal.textContent =
+      'Rp' + total.toLocaleString('id-ID');
+  }
+
+  tombolTambah.addEventListener('click', () => {
+    if (jumlahProduk < 99) {
+      jumlahProduk++;
+      perbaruiPesanan();
+    }
+  });
+
+  tombolKurang.addEventListener('click', () => {
+    if (jumlahProduk > 1) {
+      jumlahProduk--;
+      perbaruiPesanan();
+    }
+  });
+
+  perbaruiPesanan();
+})();
